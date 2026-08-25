@@ -1,0 +1,327 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #eef2ff,
+        #f8fafc
+    );
+
+    color: #1e293b;
+
+    min-height: 100vh;
+
+    padding: 40px 20px;
+}
+
+
+/* CONTAINER */
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.cabecalho h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+    color: #312e81;
+}
+
+.cabecalho p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* CARDS */
+
+.card {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    margin-bottom: 25px;
+
+    color: #312e81;
+
+    font-size: 22px;
+}
+
+
+/* FORMULÁRIO */
+
+.campo {
+    flex: 1;
+}
+
+.campo label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+    color: #475569;
+}
+
+.linha {
+    display: flex;
+
+    gap: 20px;
+}
+
+
+/* INPUTS */
+
+input,
+select {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+
+    background: #f8fafc;
+
+    color: #1e293b;
+
+    margin-bottom: 20px;
+
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+
+    border-color: #6366f1;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+
+/* BOTÃO ADICIONAR */
+
+.btn-adicionar {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #4f46e5;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.btn-adicionar:hover {
+    background: #4338ca;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px rgba(79, 70, 229, 0.3);
+}
+
+
+/* FILTROS */
+
+.filtros {
+    margin-bottom: 30px;
+}
+
+
+/* LISTA DE TAREFAS */
+
+#listaTarefas {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+
+/* CARD DA TAREFA */
+
+#listaTarefas > div {
+    background: white;
+
+    padding: 22px;
+
+    border-radius: 15px;
+
+    border-left: 5px solid #6366f1;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.07);
+
+    transition: 0.2s;
+}
+
+#listaTarefas > div:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.10);
+}
+
+
+/* PRIORIDADE */
+
+.prioridade {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    font-size: 13px;
+}
+
+.alta {
+    background: #fee2e2;
+
+    border: 1px solid #ef4444;
+
+    color: #b91c1c;
+}
+
+.media {
+    background: #fef3c7;
+
+    border: 1px solid #f59e0b;
+
+    color: #92400e;
+}
+
+.baixa {
+    background: #dcfce7;
+
+    border: 1px solid #22c55e;
+
+    color: #166534;
+}
+
+
+/* BOTÕES DAS TAREFAS */
+
+#listaTarefas button {
+    padding: 9px 15px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 15px;
+
+    margin-right: 8px;
+
+    transition: 0.2s;
+}
+
+
+/* CONCLUIR */
+
+#listaTarefas button:first-of-type {
+    background: #22c55e;
+
+    color: white;
+}
+
+#listaTarefas button:first-of-type:hover {
+    background: #16a34a;
+
+    transform: translateY(-1px);
+}
+
+
+/* EXCLUIR */
+
+#listaTarefas button:last-of-type {
+    background: #ef4444;
+
+    color: white;
+}
+
+#listaTarefas button:last-of-type:hover {
+    background: #dc2626;
+
+    transform: translateY(-1px);
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .cabecalho h1 {
+        font-size: 30px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .linha {
+        flex-direction: column;
+
+        gap: 0;
+    }
+
+    input,
+    select {
+        margin-bottom: 15px;
+    }
+}

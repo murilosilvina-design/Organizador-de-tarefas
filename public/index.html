@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minhas Tarefas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="cabecalho">
+            <h1>📋 Minhas Tarefas</h1>
+            <p>Organize suas tarefas de forma simples e rápida.</p>
+        </header>
+
+
+        <!-- FORMULÁRIO -->
+
+        <section class="card">
+
+            <h2>➕ Nova Tarefa</h2>
+
+            <form id="formTarefa">
+
+                <div class="campo">
+                    <label for="titulo">Título</label>
+                    <input
+                        type="text"
+                        id="titulo"
+                        placeholder="Digite o nome da tarefa"
+                        required
+                    >
+                </div>
+
+                <div class="linha">
+
+                    <div class="campo">
+                        <label for="data">Data</label>
+                        <input
+                            type="text"
+                            id="data"
+                            placeholder="25/08/2026"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="horario">Horário</label>
+                        <input
+                            type="text"
+                            id="horario"
+                            placeholder="14:00"
+                        >
+                    </div>
+
+                </div>
+
+
+                <div class="linha">
+
+                    <div class="campo">
+                        <label for="categoria">Categoria</label>
+
+                        <select id="categoria" required>
+
+                            <option value="">
+                                Selecione
+                            </option>
+
+                            <option value="Estudo">
+                                Estudo
+                            </option>
+
+                            <option value="Trabalho">
+                                Trabalho
+                            </option>
+
+                            <option value="Pessoal">
+                                Pessoal
+                            </option>
+
+                            <option value="Evento">
+                                Evento
+                            </option>
+
+                            <option value="Outro">
+                                Outro
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo">
+
+                        <label for="prioridade">
+                            Prioridade
+                        </label>
+
+                        <select id="prioridade" required>
+
+                            <option value="">
+                                Selecione
+                            </option>
+
+                            <option value="Alta">
+                                Alta
+                            </option>
+
+                            <option value="Média">
+                                Média
+                            </option>
+
+                            <option value="Baixa">
+                                Baixa
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn-adicionar"
+                >
+                    ➕ Adicionar Tarefa
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- FILTROS -->
+
+        <section class="card filtros">
+
+            <h2>🔎 Filtrar tarefas</h2>
+
+            <div class="linha">
+
+                <div class="campo">
+
+                    <label for="filtroStatus">
+                        Status
+                    </label>
+
+                    <select id="filtroStatus">
+
+                        <option value="todas">
+                            Todas
+                        </option>
+
+                        <option value="pendentes">
+                            Pendentes
+                        </option>
+
+                        <option value="concluidas">
+                            Concluídas
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="campo">
+
+                    <label for="filtroCategoria">
+                        Categoria
+                    </label>
+
+                    <select id="filtroCategoria">
+
+                        <option value="todas">
+                            Todas
+                        </option>
+
+                        <option value="Estudo">
+                            Estudo
+                        </option>
+
+                        <option value="Trabalho">
+                            Trabalho
+                        </option>
+
+                        <option value="Pessoal">
+                            Pessoal
+                        </option>
+
+                        <option value="Evento">
+                            Evento
+                        </option>
+
+                        <option value="Outro">
+                            Outro
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LISTA -->
+
+        <section>
+
+            <div id="listaTarefas"></div>
+
+        </section>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
